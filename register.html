@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inscription | Suivi des étudiants</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/validation.js" defer></script>
+  </head>
+  <body class="page">
+    <header class="page__entete">
+      <a class="page__marque" href="login.html">Suivi des étudiants</a>
+    </header>
+
+    <nav class="navigation" aria-label="Navigation principale">
+      <a class="navigation__lien" href="login.html">Connexion</a>
+      <a class="navigation__lien" href="register.html" aria-current="page">Inscription</a>
+    </nav>
+
+    <main class="page__contenu">
+      <section class="formulaire" aria-labelledby="titre-inscription">
+        <h1 class="formulaire__titre" id="titre-inscription">Créer un compte</h1>
+        <form class="formulaire__corps" id="inscription" novalidate>
+          <div class="champ">
+            <label class="champ__label" for="nom">Nom</label>
+            <input
+              class="champ__saisie"
+              type="text"
+              id="nom"
+              name="nom"
+              autocomplete="name"
+              aria-describedby="err-nom"
+              required
+            >
+            <small class="erreur" id="err-nom"></small>
+          </div>
+
+          <div class="champ">
+            <label class="champ__label" for="email">Adresse e-mail</label>
+            <input
+              class="champ__saisie"
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              aria-describedby="err-email"
+              required
+            >
+            <small class="erreur" id="err-email"></small>
+          </div>
+
+          <div class="champ">
+            <label class="champ__label" for="mot-de-passe">Mot de passe</label>
+            <input
+              class="champ__saisie"
+              type="password"
+              id="mot-de-passe"
+              name="mot-de-passe"
+              autocomplete="new-password"
+              minlength="8"
+              aria-describedby="err-mot-de-passe"
+              required
+            >
+            <small class="erreur" id="err-mot-de-passe"></small>
+          </div>
+
+          <div class="champ">
+            <label class="champ__label" for="confirmation">Confirmer le mot de passe</label>
+            <input
+              class="champ__saisie"
+              type="password"
+              id="confirmation"
+              name="confirmation"
+              autocomplete="new-password"
+              aria-describedby="err-confirmation"
+              required
+            >
+            <small class="erreur" id="err-confirmation"></small>
+          </div>
+
+          <button class="bouton" type="submit">S’inscrire</button>
+        </form>
+        <p class="formulaire__pied">
+          Déjà inscrit ?
+          <a class="lien" href="login.html">Se connecter</a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

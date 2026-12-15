@@ -1,0 +1,148 @@
+:root {
+  --couleur-fond: #f3f5f9;
+  --couleur-surface: #ffffff;
+  --couleur-texte: #1d2738;
+  --couleur-secondaire: #596579;
+  --couleur-primaire: #3157d5;
+  --couleur-bordure: #cbd2df;
+  --couleur-erreur: #b42318;
+  --rayon-carte: 0.75rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--couleur-texte);
+  background-color: var(--couleur-fond);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: var(--couleur-primaire);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 0.2rem solid var(--couleur-primaire);
+  outline-offset: 0.15rem;
+}
+
+.page__entete {
+  display: flex;
+  align-items: center;
+  min-height: 4rem;
+  padding: 0.75rem 1rem;
+  background-color: var(--couleur-surface);
+}
+
+.page__marque {
+  color: var(--couleur-texte);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background-color: var(--couleur-surface);
+  border-top: 1px solid var(--couleur-bordure);
+}
+
+.navigation__lien {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.navigation__lien[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 0.2rem;
+}
+
+.page__contenu {
+  width: min(100% - 2rem, 34rem);
+  margin: 2rem auto;
+}
+
+.page__titre {
+  margin-top: 0;
+}
+
+.formulaire {
+  padding: 1.5rem;
+  background-color: var(--couleur-surface);
+  border-radius: var(--rayon-carte);
+  box-shadow: 0 0.25rem 1rem rgb(29 39 56 / 8%);
+}
+
+.formulaire__titre {
+  margin: 0 0 1.25rem;
+  font-size: 1.6rem;
+}
+
+.formulaire__corps {
+  display: grid;
+  gap: 1rem;
+}
+
+.champ {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.champ__label {
+  font-weight: 600;
+}
+
+.champ__saisie {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.55rem 0.7rem;
+  color: var(--couleur-texte);
+  background-color: var(--couleur-surface);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 0.35rem;
+  font: inherit;
+}
+
+.champ__saisie[aria-invalid="true"] {
+  border-color: var(--couleur-erreur);
+}
+
+.erreur {
+  min-height: 1.25rem;
+  color: var(--couleur-erreur);
+  font-size: 0.9rem;
+}
+
+.bouton {
+  min-height: 2.75rem;
+  padding: 0.6rem 1rem;
+  color: var(--couleur-surface);
+  background-color: var(--couleur-primaire);
+  border: 0;
+  border-radius: 0.35rem;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+.bouton:hover {
+  filter: brightness(0.9);
+}
+
+.formulaire__pied {
+  margin: 1.25rem 0 0;
+  color: var(--couleur-secondaire);
+}
+
+.lien {
+  font-weight: 600;
+}
